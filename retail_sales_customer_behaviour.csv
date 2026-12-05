@@ -1,0 +1,76 @@
+transaction_id,customer_name,customer_age,gender,city,product_category,payment_mode,quantity,unit_price,total_amount,satisfaction_rating,delivery_days
+T001,Aarav,49,Male,Satara,Clothing,Cash,5,670,3350.0,5,1
+T002,Diya,49,Male,Pune,Groceries,UPI,1,200,200.0,5,2
+T003,Ishaan,36,Female,Pune,Home & Kitchen,UPI,5,1050,5250.0,5,1
+T004,Mira,50,Female,Satara,Clothing,Debit Card,3,850,2550.0,2,6
+T005,Rohan,47,Male,Satara,Electronics,Cash,1,2050,2050.0,4,4
+T006,Anaya,21,Female,Mumbai,Clothing,Debit Card,3,570,1539.0,4,4
+T007,Kabir,53,Male,Kolhapur,Electronics,Debit Card,4,1450,5800.0,3,5
+T008,Sara,58,Male,Satara,Clothing,Debit Card,4,520,2080.0,4,3
+T009,Ira,36,Female,Pune,Groceries,Debit Card,1,250,237.5,4,4
+T010,Vivaan,27,Female,Pune,Electronics,Cash,5,2270,10215.0,4,2
+T011,Tara,57,Male,Mumbai,Groceries,Debit Card,4,180,648.0,4,3
+T012,Dev,48,Male,Pune,Clothing,Debit Card,3,790,2251.5,4,5
+T013,Aditi,23,Male,Satara,Clothing,Credit Card,5,740,3700.0,5,3
+T014,Arjun,18,Female,Pune,Groceries,UPI,3,280,756.0,3,3
+T015,Meera,24,Female,Satara,Electronics,Debit Card,2,2220,3996.0,5,1
+T016,Om,51,Female,Pune,Clothing,Debit Card,4,730,2920.0,3,4
+T017,Kavya,41,Female,Satara,Groceries,Debit Card,5,220,1100.0,4,1
+T018,Reyansh,49,Female,Pune,Clothing,Credit Card,1,750,750.0,4,2
+T019,Saanvi,50,Male,Pune,Clothing,Debit Card,3,810,2430.0,5,3
+T020,Atharv,52,Female,Solapur,Books,Cash,2,420,756.0,5,2
+T021,Avni,36,Male,Pune,Electronics,Cash,1,2070,1966.5,5,3
+T022,Aditya,43,Male,Mumbai,Books,Debit Card,5,420,2100.0,3,5
+T023,Ishita,43,Male,Satara,Home & Kitchen,Debit Card,2,1260,2520.0,4,3
+T024,Krish,24,Female,Mumbai,Groceries,Cash,1,180,180.0,3,6
+T025,Myra,37,Male,Satara,Clothing,Credit Card,1,780,741.0,4,3
+T026,Neel,52,Female,Solapur,Groceries,Cash,1,240,240.0,4,4
+T027,Pihu,38,Male,Solapur,Clothing,Cash,4,840,3192.0,3,1
+T028,Rahul,19,Female,Mumbai,Clothing,Credit Card,3,580,1566.0,5,1
+T029,Riya,56,Male,Satara,Groceries,Debit Card,5,230,1035.0,5,3
+T030,Samarth,53,Male,Pune,Clothing,Debit Card,4,540,2160.0,3,1
+T031,Tanvi,31,Male,Satara,Home & Kitchen,Credit Card,1,800,800.0,5,3
+T032,Ved,38,Female,Satara,Groceries,Debit Card,3,180,513.0,5,2
+T033,Yash,54,Male,Mumbai,Groceries,Debit Card,3,220,627.0,5,4
+T034,Zoya,32,Male,Satara,Home & Kitchen,Cash,1,830,788.5,4,4
+T035,Aanya,48,Female,Pune,Home & Kitchen,Credit Card,4,960,3456.0,4,4
+T036,Dhruv,50,Female,Satara,Clothing,Debit Card,4,520,1976.0,4,5
+T037,Gauri,25,Male,Kolhapur,Groceries,Debit Card,5,270,1282.5,4,1
+T038,Harsh,24,Male,Pune,Books,Debit Card,5,290,1450.0,5,2
+T039,Jhanvi,50,Female,Kolhapur,Electronics,Debit Card,5,1660,7470.0,3,3
+T040,Kunal,50,Male,Kolhapur,Books,Credit Card,1,370,370.0,4,3
+T041,Leena,50,Female,Satara,Books,Debit Card,5,370,1850.0,3,4
+T042,Manav,43,Male,Satara,Books,UPI,1,440,418.0,3,5
+T043,Nisha,42,Female,Mumbai,Groceries,UPI,4,270,972.0,5,1
+T044,Parth,60,Female,Solapur,Home & Kitchen,UPI,4,1180,4248.0,4,3
+T045,Prisha,49,Male,Pune,Home & Kitchen,Credit Card,5,770,3850.0,5,2
+T046,Rudra,30,Male,Solapur,Groceries,Credit Card,2,180,360.0,2,3
+T047,Sahil,59,Female,Pune,Clothing,Cash,2,530,954.0,2,5
+T048,Shreya,45,Male,Kolhapur,Groceries,Debit Card,1,170,153.0,4,4
+T049,Tanish,45,Female,Pune,Electronics,Cash,1,2310,2194.5,3,2
+T050,Uma,18,Male,Solapur,Groceries,Credit Card,4,270,972.0,5,2
+T051,Varun,23,Female,Solapur,Books,Debit Card,3,320,960.0,3,4
+T052,Wamiqa,55,Male,Satara,Home & Kitchen,UPI,1,1250,1250.0,5,2
+T053,Yuvraj,39,Male,Pune,Home & Kitchen,Cash,3,1220,3660.0,4,3
+T054,Aarohi,59,Female,Solapur,Home & Kitchen,Cash,3,990,2970.0,5,3
+T055,Bhavesh,33,Female,Satara,Books,Debit Card,1,410,369.0,5,2
+T056,Charvi,46,Female,Solapur,Electronics,Cash,3,1940,5529.0,4,4
+T057,Darsh,49,Male,Kolhapur,Clothing,Cash,1,550,550.0,5,3
+T058,Esha,41,Female,Mumbai,Home & Kitchen,Credit Card,5,1260,5670.0,5,2
+T059,Farhan,55,Male,Mumbai,Clothing,Debit Card,4,600,2400.0,4,3
+T060,Geeta,58,Female,Pune,Home & Kitchen,UPI,4,1000,4000.0,3,4
+T061,Jay,40,Male,Kolhapur,Groceries,Debit Card,1,200,180.0,2,5
+T062,Kiara,48,Male,Satara,Clothing,Credit Card,2,840,1512.0,3,5
+T063,Laksh,47,Male,Satara,Clothing,Credit Card,3,670,1909.5,3,4
+T064,Mahi,58,Female,Solapur,Clothing,Credit Card,1,540,513.0,4,5
+T065,Nakul,38,Female,Pune,Groceries,UPI,1,170,170.0,4,4
+T066,Oviya,28,Male,Pune,Books,Cash,3,430,1290.0,4,4
+T067,Pranav,36,Female,Solapur,Home & Kitchen,Cash,5,970,4607.5,5,2
+T068,Rhea,52,Female,Mumbai,Electronics,UPI,3,1410,3807.0,3,3
+T069,Samar,18,Female,Solapur,Electronics,Debit Card,4,1960,7056.0,3,5
+T070,Trisha,55,Female,Kolhapur,Books,UPI,5,430,2042.5,5,3
+T071,Uday,38,Male,Satara,Home & Kitchen,Cash,5,1010,4545.0,4,3
+T072,Veda,34,Male,Mumbai,Electronics,Credit Card,4,1580,6320.0,5,1
+T073,Yamini,51,Male,Mumbai,Home & Kitchen,Cash,3,1000,2850.0,4,4
+T074,Zain,37,Male,Satara,Home & Kitchen,Credit Card,1,1240,1116.0,3,3
+T075,Amol,23,Male,Solapur,Electronics,Cash,3,1920,5184.0,5,4
